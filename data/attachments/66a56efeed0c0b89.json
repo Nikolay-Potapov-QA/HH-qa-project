@@ -1,0 +1,21 @@
+{
+    "Server": "ddos-guard",
+    "Connection": "keep-alive",
+    "Keep-Alive": "timeout=60",
+    "Set-Cookie": "__ddg9_=20.72.87.98; Domain=.hh.ru; Path=/; Expires=Fri, 27-Nov-2026 17:35:02 GMT",
+    "Date": "Fri, 27 Nov 2026 17:15:02 GMT",
+    "Content-Type": "application/json; charset=UTF-8",
+    "Content-Length": "81",
+    "x-request-id": "179579970266081aea73a6758653f007",
+    "access-control-allow-origin": "*",
+    "access-control-expose-headers": "Location, ETag, Date, Expires, Cache-Control, Content-Type, X-Request-ID",
+    "cache-control": "no-cache",
+    "pragma": "no-cache",
+    "server-timing": "frontik;desc=\"frontik execution time\";dur=0.0036478042602539062",
+    "X-Request-ID": "179579970266081aea73a6758653f007",
+    "Report-To": "{\"group\":\"csp-endpoint\",\"max_age\":3600,\"endpoints\":[{\"url\":\"https:\\/\\/nel.hhdev.ru\\/report\\/api\"}]}",
+    "NEL": "{\"success_fraction\":0,\"report_to\":\"nel\",\"max_age\":3600}",
+    "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+    "X-Frame-Options": "SAMEORIGIN",
+    "X-Content-Type-Options": "nosniff"
+}

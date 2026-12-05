@@ -1,0 +1,18 @@
+{
+    "Date": "Sat, 05 Dec 2026 16:07:06 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "344",
+    "Connection": "keep-alive",
+    "x-srv-trace": "v=1;t=de2451aad3fa6977",
+    "x-srv-span": "v=1;s=49fc321648b60f05",
+    "access-control-allow-origin": "*",
+    "x-ratelimit-limit": "120",
+    "x-ratelimit-remaining": "117",
+    "x-ratelimit-reset": "1796486886",
+    "etag": "W/\"158-z7rBGIyjuSc46a5Mad7bTT5zv14\"",
+    "vary": "Accept-Encoding",
+    "set-cookie": "__cf_bm=HrCefISTNg66U1VV6q1u.LI.jO1ZCv64vdeuajppnnc-1796486826.720333-1.0.1.1-pZV9x9TztPUqP7YgIUKFXsPE.r6Rp0jFbMfvBrfVS79fDH7eYefWDx3PZOxqRGHC9MwCxjJQ2D6JWt8iFVzlMrGIievYys9wKCljfODnp9_0UsOashXfJ.NmDuPl9A8G; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=pstmn.io; Expires=Sat, 05 Dec 2026 16:37:06 GMT",
+    "cf-cache-status": "DYNAMIC",
+    "Server": "cloudflare",
+    "CF-RAY": "a6544d4afeb49167-IAD"
+}
